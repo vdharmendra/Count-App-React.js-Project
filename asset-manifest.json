@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Count-App-React.js-Project/static/css/main.7a49309e.css",
+    "main.js": "/Count-App-React.js-Project/static/js/main.4b5868ee.js",
+    "index.html": "/Count-App-React.js-Project/index.html",
+    "main.7a49309e.css.map": "/Count-App-React.js-Project/static/css/main.7a49309e.css.map",
+    "main.4b5868ee.js.map": "/Count-App-React.js-Project/static/js/main.4b5868ee.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7a49309e.css",
+    "static/js/main.4b5868ee.js"
+  ]
+}
